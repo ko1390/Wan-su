@@ -1,0 +1,11 @@
+# Gradle / Android build outputs
+android-src/.gradle/
+android-src/build/
+android-src/app/build/
+android-src/local.properties
+*.iml
+.idea/
+
+# Generated package artifacts
+kr.ygpehev.overlayclock.zip
+nemesis-package/app/OverlayClock.apk
