@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-31T17:24:53+09:00",
+  "updatedAt": "2026-12-31T17:50:17+09:00",
   "apps": [
     {
       "id": "kr.ygpehev.neoneq",
@@ -28,10 +28,10 @@
       "id": "kr.ygpehev.files",
       "name": "K7 File Manager",
       "displayName": "파일 관리",
-      "version": "1.3.2",
-      "size": 172589,
-      "sha256": "8106767094ef11632fee91844351fa753bf8b5542386a5a3c7238773a62eb5cd",
-      "url": "https://raw.githubusercontent.com/ko1390/Wan-su/main/k7-store/packages/kr.ygpehev.files-v1.3.2.zip",
+      "version": "1.3.3",
+      "size": 177906,
+      "sha256": "5b8e23f2fa3d66435416b623d78ee5a6e3104d85ec4fcba486fd83b0d70526bb",
+      "url": "https://raw.githubusercontent.com/ko1390/Wan-su/main/k7-store/packages/kr.ygpehev.files-v1.3.3.zip",
       "shortDesc": "터치 파일 탐색기 + 무선 전송 · K7 Link",
       "updatedAt": "2026-12-31"
     },
