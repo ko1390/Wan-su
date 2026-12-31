@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-31T15:59:48+09:00",
+  "updatedAt": "2026-12-31T16:10:46+09:00",
   "apps": [
     {
       "id": "kr.ygpehev.neoneq",
@@ -39,10 +39,10 @@
       "id": "kr.ygpehev.backup",
       "name": "K7 System Backup",
       "displayName": "시스템 백업",
-      "version": "1.2.0",
-      "size": 75226,
-      "sha256": "7096e8d8c68b63aadb28c7c1552cdc5f27899704bf7768d364e5a8c277e7d8f9",
-      "url": "https://raw.githubusercontent.com/ko1390/Wan-su/main/k7-store/packages/kr.ygpehev.backup-v1.2.0.zip",
+      "version": "1.3.0",
+      "size": 102762,
+      "sha256": "d3665e3c9e3cd4abb1ca992abbfebc0c90df767f2a883a31eddf990c708525b7",
+      "url": "https://raw.githubusercontent.com/ko1390/Wan-su/main/k7-store/packages/kr.ygpehev.backup-v1.3.0.zip",
       "shortDesc": "NEMESIS 읽기 전용 백업 · 내부저장소",
       "updatedAt": "2026-12-31"
     },
