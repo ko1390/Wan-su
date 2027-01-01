@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2027-01-01T15:01:27+09:00",
+  "updatedAt": "2027-01-01T16:21:21+09:00",
   "apps": [
     {
       "id": "kr.ygpehev.neoneq",
@@ -50,11 +50,11 @@
       "id": "kr.ygpehev.healthcheck",
       "name": "K7 Health Check",
       "displayName": "K7 Health Check",
-      "version": "1.2.2",
-      "size": 68661,
-      "sha256": "c6dff48ae367d22ea8f9c6418c17dd97c99338f9c6692f91f1e07c898f8de02f",
-      "url": "https://raw.githubusercontent.com/ko1390/Wan-su/main/k7-store/packages/kr.ygpehev.healthcheck-v1.2.2.zip",
-      "shortDesc": "3분 CPU·메모리·에러 읽기 전용 진단",
+      "version": "1.3.0",
+      "size": 77685,
+      "sha256": "db5588177bd7f6a3fed521ab041540cd006b2ed21bcb786e67f1c5cb017fd48e",
+      "url": "https://raw.githubusercontent.com/ko1390/Wan-su/main/k7-store/packages/kr.ygpehev.healthcheck-v1.3.0.zip",
+      "shortDesc": "3분 진단 + 앱 설정 수집 · 읽기 전용",
       "updatedAt": "2027-01-01"
     },
     {

@@ -60,7 +60,7 @@ APPS = {
     "kr.ygpehev.navibar": ("사이드 내비 바", "세로 6버튼 오버레이 바 · K7 왼쪽 / 카니발 오른쪽"),
     "kr.ygpehev.files": ("파일 관리", "터치 파일 탐색기 + 무선 전송 · K7 Link"),
     "kr.ygpehev.backup": ("시스템 백업", "NEMESIS 읽기 전용 백업 · 내부저장소"),
-    "kr.ygpehev.healthcheck": ("K7 Health Check", "3분 CPU·메모리·에러 읽기 전용 진단"),
+    "kr.ygpehev.healthcheck": ("K7 Health Check", "3분 진단 + 앱 설정 수집 · 읽기 전용"),
     "kr.ygpehev.customicons": ("커스텀 아이콘", "ccNC 홈 3D 글래스 단축 아이콘 21종"),
     "kr.ygpehev.cfghub": ("통합 설정", "휴대폰식 2단 설정 허브"),
     "kr.ygpehev.gpstaxi": ("GPS 택시미터기", "GPS 속도·거리 요금 추정 + 노래 정보"),
