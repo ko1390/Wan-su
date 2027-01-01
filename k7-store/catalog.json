@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2027-01-01T15:01:00+09:00",
+  "updatedAt": "2027-01-01T15:01:27+09:00",
   "apps": [
     {
       "id": "kr.ygpehev.neoneq",
@@ -17,11 +17,11 @@
       "id": "kr.ygpehev.navibar",
       "name": "Side Navi Bar",
       "displayName": "사이드 내비 바",
-      "version": "1.1.1",
-      "size": 111494,
-      "sha256": "959062c00f23e87ac68c1a0f601e3958565dbe7a5a92407dfc87b571c99ba8a1",
-      "url": "https://raw.githubusercontent.com/ko1390/Wan-su/main/k7-store/packages/kr.ygpehev.navibar-v1.1.1.zip",
-      "shortDesc": "왼쪽 세로 6버튼 오버레이 바",
+      "version": "1.2.0",
+      "size": 116489,
+      "sha256": "52000b9aa0df8a0cb5f3921921b71edbdcaa659412b0cf215be040217607d3e4",
+      "url": "https://raw.githubusercontent.com/ko1390/Wan-su/main/k7-store/packages/kr.ygpehev.navibar-v1.2.0.zip",
+      "shortDesc": "세로 6버튼 오버레이 바 · K7 왼쪽 / 카니발 오른쪽",
       "updatedAt": "2027-01-01"
     },
     {

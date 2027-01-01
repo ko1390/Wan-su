@@ -57,7 +57,7 @@ PKG_GLOBS = ("kr.ygpehev.*.zip", "ccnc.theme.*.zip")
 # `name` in catalog.json stays the NEMESIS package name; `displayName` is this Korean name.
 APPS = {
     "kr.ygpehev.neoneq": ("Neon EQ", "차량용 네온 이퀄라이저 · KRELL 7밴드"),
-    "kr.ygpehev.navibar": ("사이드 내비 바", "왼쪽 세로 6버튼 오버레이 바"),
+    "kr.ygpehev.navibar": ("사이드 내비 바", "세로 6버튼 오버레이 바 · K7 왼쪽 / 카니발 오른쪽"),
     "kr.ygpehev.files": ("파일 관리", "터치 파일 탐색기 + 무선 전송 · K7 Link"),
     "kr.ygpehev.backup": ("시스템 백업", "NEMESIS 읽기 전용 백업 · 내부저장소"),
     "kr.ygpehev.healthcheck": ("K7 Health Check", "3분 CPU·메모리·에러 읽기 전용 진단"),
