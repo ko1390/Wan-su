@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2027-01-01T14:42:58+09:00",
+  "updatedAt": "2027-01-01T15:01:00+09:00",
   "apps": [
     {
       "id": "kr.ygpehev.neoneq",
@@ -121,6 +121,17 @@
       "sha256": "4736cde77d76145b2b23ada53e8b35461ee22000e25471113802a1a65182a30b",
       "url": "https://raw.githubusercontent.com/ko1390/Wan-su/main/k7-store/packages/kr.ygpehev.omok-v1.0.0.zip",
       "shortDesc": "AI 3단계 · 렌주 규칙 · 테마 오목",
+      "updatedAt": "2027-01-01"
+    },
+    {
+      "id": "ccnc.theme.aa-dark-glass3d",
+      "name": "AA Dark - 3D Glass",
+      "displayName": "AA Dark - 3D Glass",
+      "version": "1.0.0",
+      "size": 618216,
+      "sha256": "251e07af16327483b022acf9de88392cdfd96088f9cf0e6ed60be34e40f57214",
+      "url": "https://raw.githubusercontent.com/ko1390/Wan-su/main/k7-store/packages/ccnc.theme.aa-dark-glass3d-v1.0.0.zip",
+      "shortDesc": "배경화면 + 3D 글래스 아이콘 60종 테마팩",
       "updatedAt": "2027-01-01"
     }
   ]

@@ -47,7 +47,11 @@ CATALOG = STORE / "catalog.json"
 DEFAULT_REPO = "ko1390/Wan-su"
 DEFAULT_BRANCH = "main"
 KST = datetime.timezone(datetime.timedelta(hours=9))
-PKG_RE = re.compile(r"^(kr\.ygpehev\.[a-z0-9]+)-v(\d+(?:\.\d+)*)\.zip$")
+PKG_RE = re.compile(r"^((?:kr\.ygpehev|ccnc\.theme)\.[a-z0-9-]+)-v(\d+(?:\.\d+)*)\.zip$")
+# Package zip filename prefixes published in the store:
+#   kr.ygpehev.*  — K7/Carnival apps built for the updater
+#   ccnc.theme.*  — ccNC Home theme packs (added explicitly with --add)
+PKG_GLOBS = ("kr.ygpehev.*.zip", "ccnc.theme.*.zip")
 
 # Korean display name + short description shown in the K7 Updater list.
 # `name` in catalog.json stays the NEMESIS package name; `displayName` is this Korean name.
@@ -64,6 +68,7 @@ APPS = {
     "kr.ygpehev.rebootbtn": ("홈 재시작 버튼", "ccNC 홈 전용 재시작 버튼"),
     "kr.ygpehev.omok": ("오목 프로", "AI 3단계 · 렌주 규칙 · 테마 오목"),
     "kr.ygpehev.updater": ("K7 업데이터", "GitHub 카탈로그 · SHA-256 검증 설치"),
+    "ccnc.theme.aa-dark-glass3d": ("AA Dark - 3D Glass", "배경화면 + 3D 글래스 아이콘 60종 테마팩"),
 }
 ORDER = list(APPS.keys())
 
@@ -105,7 +110,7 @@ def read_package(path: Path) -> dict:
     """Opens a package zip and returns its NEMESIS metadata + file facts."""
     m = PKG_RE.match(path.name)
     if not m:
-        raise SystemExit(f"{path.name}: not a kr.ygpehev.<app>-v<version>.zip package")
+        raise SystemExit(f"{path.name}: not a kr.ygpehev.<app> / ccnc.theme.<name> -v<version>.zip package")
     with zipfile.ZipFile(path) as z:
         bad = z.testzip()
         if bad is not None:
@@ -135,7 +140,8 @@ def scan_packages() -> dict[str, dict]:
     best: dict[str, dict] = {}
     if not PACKAGES.is_dir():
         return best
-    for p in sorted(PACKAGES.glob("kr.ygpehev.*.zip")):
+    files = sorted({p for g in PKG_GLOBS for p in PACKAGES.glob(g)})
+    for p in files:
         info = read_package(p)
         prev = best.get(info["id"])
         if prev is None or vtuple(info["version"]) > vtuple(prev["version"]):
@@ -174,7 +180,11 @@ def build_catalog(base_url: str) -> dict:
 
 
 def sync_downloads(src: Path, prune: bool = False) -> None:
-    """Copies every kr.ygpehev.*.zip from src that is newer (version) than what packages/ has."""
+    """Copies every kr.ygpehev.*.zip from src that is newer (version) than what packages/ has.
+
+    Theme packs (ccnc.theme.*) are not bulk-synced (downloads/ holds several theme drafts);
+    add the one to publish explicitly with --add.
+    """
     PACKAGES.mkdir(parents=True, exist_ok=True)
     have = scan_packages()
     copied = []
