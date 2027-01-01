@@ -1,14 +1,14 @@
 {
   "schema": 1,
-  "updatedAt": "2027-01-01T14:41:47+09:00",
+  "updatedAt": "2027-01-01T14:42:58+09:00",
   "apps": [
     {
       "id": "kr.ygpehev.neoneq",
       "name": "Neon EQ",
       "displayName": "Neon EQ",
       "version": "2.0.8",
-      "size": 338312,
-      "sha256": "d4bb7da48ce624b1d81c9b811980c372d36871e01923fb1776f84484f3688262",
+      "size": 338258,
+      "sha256": "b1b364f54f022682c1d0285797a56b346c74ec453a7b127e77e16979e7b90e2d",
       "url": "https://raw.githubusercontent.com/ko1390/Wan-su/main/k7-store/packages/kr.ygpehev.neoneq-v2.0.8.zip",
       "shortDesc": "차량용 네온 이퀄라이저 · KRELL 7밴드",
       "updatedAt": "2027-01-01"
